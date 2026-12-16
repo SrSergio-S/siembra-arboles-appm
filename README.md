@@ -1,5 +1,7 @@
 # 🌳 Siembra Verde – App móvil de siembra de árboles
 
+**▶️ Abrir la app:** https://srsergio-s.github.io/siembra-arboles-appm/
+
 Aplicación móvil escrita en **Python** con **Programación Orientada a Objetos**, que
 se ejecuta directamente en el navegador gracias a [Pyodide](https://pyodide.org)
 (Python compilado a WebAssembly). Se publica en **GitHub Pages** y puede
