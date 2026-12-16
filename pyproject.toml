@@ -1,0 +1,23 @@
+[project]
+name = "siembra-verde"
+version = "1.0.0"
+description = "Aplicación móvil (PWA) en Python para registrar la siembra de árboles."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+# E/F: errores básicos, I: orden de imports, N: nombres, B: errores comunes,
+# C90: complejidad ciclomática (evita funciones "espagueti"), SIM: simplificaciones.
+# N818 se ignora porque las excepciones usan el prefijo español "Error".
+select = ["E", "F", "I", "N", "B", "C90", "SIM", "UP"]
+ignore = ["N818", "UP006", "UP007", "UP035", "UP045"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 6

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Aplicación móvil para registrar y medir el impacto de la siembra de árboles.">
+  <meta name="theme-color" content="#1f6f43">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Siembra Verde">
+  <title>Siembra Verde</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/iconos/icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/iconos/icono-192.png">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+  <div class="app">
+    <header class="barra-superior">
+      <span class="logo" aria-hidden="true">🌳</span>
+      <h1>Siembra Verde</h1>
+    </header>
+
+    <!-- Pantalla de carga mientras se descarga el intérprete de Python. -->
+    <section id="carga" class="carga" aria-live="polite">
+      <div class="carga-icono" aria-hidden="true">🌱</div>
+      <p id="carga-mensaje">Preparando la aplicación…</p>
+    </section>
+
+    <!-- Contenedor de vistas: rejilla de 3 columnas gestionada por Python. -->
+    <main id="contenido" class="rejilla contenido"></main>
+
+    <!-- Barra inferior de navegación (3 columnas). -->
+    <nav id="navegacion" class="navegacion" aria-label="Navegación principal"></nav>
+
+    <div id="notificacion" class="notificacion" role="status"></div>
+  </div>
+
+  <script src="assets/js/cargador.js" defer></script>
+</body>
+</html>
